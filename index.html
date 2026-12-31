@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es" data-title-es="En qué se va tu dinero" data-title-en="Where your money goes">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' blob: data:; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b1018">
+<meta name="description" content="Abre el archivo que descargas de tu banco y mira en qué se fue tu dinero. Gratis, y el archivo no sale de tu dispositivo.">
+<title>En qué se va tu dinero</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2346adff' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M4 20V10h4v10zM10 20V4h4v16zM16 20v-7h4v7z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./app/base/base.css">
+<link rel="stylesheet" href="./app/base/selector.css">
+<link rel="stylesheet" href="./app/taller/taller.css">
+<link rel="stylesheet" href="./app/gastos/gastos.css">
+<script src="./app/base/idioma.js"></script>
+<script type="module" src="./app/gastos/gastos.js"></script>
+<script defer src="./app/base/offline.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido"><span data-solo="es">Ir al contenido</span><span data-solo="en" lang="en" hidden>Skip to content</span></a>
+<header class="marco"><b><span data-solo="es">En qué se va tu dinero</span><span data-solo="en" lang="en" hidden>Where your money goes</span></b><button id="idioma" type="button">EN</button></header>
+<main id="contenido" class="taller">
+  <div id="app"><noscript><p><span data-solo="es">Esta herramienta necesita JavaScript para funcionar.</span><span data-solo="en" lang="en" hidden>This tool needs JavaScript to work.</span></p></noscript></div>
+</main>
+</body>
+</html>

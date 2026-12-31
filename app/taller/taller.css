@@ -1,0 +1,94 @@
+/* Botones, campos, hojas y avisos. Todo cuelga de .taller. */
+.taller{color-scheme: dark; --selector-fondo:var(--bg); --selector-tinta:var(--ink); --selector-borde:var(--line); --selector-acento:var(--accent);
+  --bg: #0a131d; --bg-deep: #060b12; --panel: #111d2a; --raise: #182839; --line: #26394d; --line-soft: #1a2a3b;
+  --ink: #eef4fb; --soft: #9fb1c5; --accent: #46adff; --on-accent: #04121f; --warm: #f4c27a; --bad: #ff8a7a; --good: #5fd3a2;
+  --paper: #ffffff; --shade: 0 18px 50px rgb(0 0 0 / 45%); --glow: rgb(70 173 255 / 16%);
+  --r: 16px; --ease: cubic-bezier(.2, .8, .2, 1);
+  font: 400 16px/1.5 Geist, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;}
+/* En la página: entre el encabezado y el pie. */
+main.taller{position:relative;z-index:6;display:flex;flex-direction:column;width:100%;max-width:none;margin:0;padding:0}
+.taller,.taller *,.taller *::before,.taller *::after{box-sizing:border-box}
+.taller [hidden]{display:none!important}
+.taller #app{flex:1;display:flex;flex-direction:column;min-width:0}
+/* Los botones de la herramienta: sus datos, la privacidad y los ajustes. El título ya lo dice el encabezado. */
+.taller .kit-tool{position:relative;z-index:2;display:flex;justify-content:flex-end;gap:4px;padding:12px clamp(8px,2.2vw,32px) 0}
+.taller .kit-tool h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+main.taller noscript p{max-width:34rem;margin:48px auto;padding:0 16px;color:var(--soft);text-align:center}
+/* Con algo abierto que necesita toda la pantalla (firmar un documento), la barra de la página espera detrás. */
+html.taller-lleno,html.taller-lleno body{overflow:hidden}
+html.taller-lleno :is(header.marco,footer.marco-pie){display:none}
+html.taller-lleno main.taller{position:fixed;inset:0;z-index:60;max-width:none;background:var(--bg)}
+.taller .barra{flex:none;display:flex;align-items:center;gap:8px;height:64px;padding:0 max(12px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left));border-bottom:1px solid var(--line-soft);background:var(--bg)}
+.taller .barra h1{margin-right:auto;font-size:16px;font-weight:650;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.taller h1,.taller h2,.taller h3,.taller p{margin: 0;}
+.taller h2{font-size: 20px; line-height: 1.25; font-weight: 650; letter-spacing: -.01em;}
+.taller h3{font-size: 14px; font-weight: 600; color: var(--soft);}
+.taller a{color: var(--accent);}
+.taller button,.taller input{font: inherit; color: inherit;}
+.taller button{cursor: pointer;}
+.taller :focus-visible{outline: 2px solid var(--accent); outline-offset: 3px;}
+.taller .soft{color: var(--soft);}
+.taller .small{font-size: 14px;}
+.taller .sr{position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;}
+.taller svg.i{width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block;}
+.taller .t-btn{display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); font-weight: 600; text-decoration: none; color: var(--ink); transition: background .15s, border-color .15s, transform .15s var(--ease);}
+.taller .t-btn:hover:not(:disabled){border-color: var(--accent);}
+.taller .t-btn:active:not(:disabled){transform: scale(.97);}
+.taller .t-btn:disabled{opacity: .45; cursor: default;}
+.taller .t-btn.main{background: var(--accent); border-color: var(--accent); color: var(--on-accent);}
+.taller .t-btn.main:hover:not(:disabled){filter: brightness(1.07);}
+.taller .ico{display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: none; color: var(--soft); flex: none; text-decoration: none; transition: background .15s, color .15s;}
+.taller .ico:hover:not(:disabled){background: var(--raise); color: var(--ink);}
+.taller .ico.on,.taller .ico.main{color: var(--accent);}
+.taller .ico:disabled{opacity: .35; cursor: default;}
+.taller .field{display: grid; gap: 6px;}
+.taller .field > label,.taller .field > .name{font-size: 14px; font-weight: 600;}
+.taller .field input:not([type="checkbox"]){min-height: 44px; width: 100%; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg);}
+.taller .field select{width:100%}
+.taller .check{display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer;}
+.taller .check input{flex:none;cursor:pointer;appearance:none;-webkit-appearance:none;width:22px;height:22px;margin:0;border:1.5px solid rgba(190,215,255,.62);border-radius:7px;background-color:rgba(12,20,32,.55)}
+.taller .check input:checked{border-color:var(--accent);background-color:var(--accent);background-image:linear-gradient(225deg,#fff 0 26%,transparent 26%)}
+/* A choice: the picked one changes color and gets a corner mark. */
+.taller .seg{display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; border: 0; padding: 0; margin: 0;}
+.taller .seg button{position: relative; min-height: 44px; padding: 6px 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); font-size: 15px; font-weight: 550; overflow: hidden;}
+.taller .seg button[aria-pressed="true"]{border-color: var(--accent); background: var(--glow);}
+.taller .seg button[aria-pressed="true"]::after{content: ""; position: absolute; right: 0; top: 0; border: 7px solid; border-color: var(--accent) var(--accent) transparent transparent;}
+.taller dialog{border: 1px solid var(--line); border-radius: 22px; background: var(--panel); color: var(--ink); padding: 24px; width: min(480px, calc(100vw - 24px)); max-height: min(88dvh, 760px); overflow: auto; box-shadow: var(--shade);}
+.taller dialog::backdrop{background: rgb(4 9 15 / 60%);}
+.taller dialog[open]{animation: rise .26s var(--ease);}
+.taller dialog .head{display: flex; align-items: center; gap: 12px; margin: -8px -8px 16px 0;}
+.taller dialog .head h2{flex: 1;}
+.taller dialog .body{display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px;}
+.taller dialog .t-pie{display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px; flex-wrap: wrap;}
+/* Lo que sigue con el archivo terminado: un botón grande y los demás a su lado, siempre a la vista aunque el panel sea largo. */
+.taller .acts{position: sticky; z-index: 1; bottom: 0; display: flex; gap: 8px; align-items: center; margin-bottom: -8px; padding-block: 8px; background: var(--panel);}
+.taller dialog:has(.acts) .toast{bottom: 68px;}
+.taller .acts .t-btn{flex: 1;}
+.taller .acts .ico{border: 1px solid var(--line);}
+@keyframes rise{from { opacity: .4; transform: translateY(18px); }}
+@media (max-width: 640px){
+.taller dialog{width: 100%; max-width: 100%; margin: auto 0 0; border-radius: 22px 22px 0 0; padding-bottom: calc(20px + env(safe-area-inset-bottom));}
+.taller dialog .t-pie .t-btn{flex: 1;}
+}
+.taller .toast{position: fixed; z-index: 50; left: 50%; bottom: calc(108px + env(safe-area-inset-bottom)); translate: -50% 0; max-width: min(520px, calc(100vw - 24px)); padding: 12px 18px; border-radius: 14px; background: var(--ink); color: var(--bg); font-weight: 550; font-size: 15px; box-shadow: var(--shade); animation: rise .22s var(--ease); width: max-content;}
+.taller .toast[data-kind="error"]{background: var(--bad); color: #2a0803;}
+.taller dialog .toast{position: sticky; bottom: 0; z-index: 2; translate: none; width: fit-content; max-width: 100%; box-shadow: none;}
+/* Con un panel abierto, un «Guardada» va arriba: así el panel no crece y sus botones no se mueven bajo el dedo. */
+.taller dialog .toast[data-kind="info"]{position: fixed; top: calc(16px + env(safe-area-inset-top)); bottom: auto; left: 50%; translate: -50% 0; box-shadow: var(--shade);}
+@media (prefers-reduced-motion: reduce){
+.taller *,.taller *::before,.taller *::after{animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important;}
+}
+html[data-movimiento="nada"] .taller *,html[data-movimiento="nada"] .taller *::before,html[data-movimiento="nada"] .taller *::after{animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important;}
+/* En el teléfono, lo que queda fijo abajo se pone encima de él. */
+.taller{--t-abajo:0px}
+@media (max-width:760px){html:not(.taller-lleno) .taller{--t-abajo:72px}}
+.taller .toast{bottom:calc(var(--t-abajo) + 108px + env(safe-area-inset-bottom))}
+/* Las esquinas de un papel sobre su foto (ui/corners.js). */
+.taller .crop{position: relative; justify-self: center; touch-action: none; user-select: none; margin: 12px;}
+.taller .crop > canvas{display: block; width: 100%; height: 100%; border-radius: 4px;}
+.taller .crop svg{position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none;}
+.taller .crop polygon{fill: rgb(70 173 255 / 5%); stroke: var(--accent); stroke-width: 2; vector-effect: non-scaling-stroke;}
+.taller .corner{position: absolute; width: 44px; height: 44px; margin: -22px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: move; touch-action: none;}
+.taller .corner::before{content: ""; position: absolute; inset: 11px; border-radius: 50%; border: 3px solid #fff; background: rgb(10 108 196 / 55%); box-shadow: 0 1px 6px rgb(0 0 0 / 50%);}
+.taller .crop .loupe{position: absolute; width: 104px; height: 104px; top: 8px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 4px 16px rgb(0 0 0 / 50%); pointer-events: none;}
+.taller .crop-kit{display: flex; align-items: center; justify-content: space-between;}

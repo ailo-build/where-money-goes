@@ -1,0 +1,23 @@
+/* What every page shares: the letters, the colors and the bar at the top. Change the colors here. */
+@font-face{font-family:"Geist";src:url("../fonts/Geist-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --bg:#0b1018;--ink:#f5f7fb;--soft:#b6c0cf;--dim:#8a96aa;--faint:#3b465a;
+  --line:rgba(190,215,255,.1);--line-2:rgba(190,215,255,.2);--panel:rgba(18,27,41,.72);
+  --accent:#46adff;--accent-ink:#04111f;--dot:#ffbd56;
+  --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip;scrollbar-color:var(--faint) var(--bg)}
+body{margin:0;overflow-x:clip;font-size:1rem;line-height:1.55;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(ellipse 65% 91% at 87% 42%,#192435 0%,#121b29 38%,var(--bg) 82%) fixed}
+main{flex:1}
+p,li{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:var(--accent-ink)}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:var(--ink);color:var(--bg);padding:.6rem .9rem;border-radius:8px}
+.skip:focus{left:8px}
+.marco{position:relative;z-index:7;flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 clamp(16px,2.6vw,40px)}
+.marco b{font-size:1.0625rem;font-weight:620;letter-spacing:-.01em}
+#idioma{min-width:44px;min-height:44px;padding:0 10px;border:1px solid var(--line-2);border-radius:12px;background:var(--panel);font-size:.875rem;font-weight:600;cursor:pointer}
+#idioma:hover{border-color:var(--accent)}

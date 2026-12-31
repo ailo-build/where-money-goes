@@ -1,0 +1,570 @@
+{
+  "title": {
+    "es": "En qué se va tu dinero",
+    "en": "Where your money goes"
+  },
+  "short": {
+    "es": "Gastos",
+    "en": "Spending"
+  },
+  "stage": {
+    "es": "Mira en qué se fue tu dinero",
+    "en": "See where your money went"
+  },
+  "stage.private": {
+    "es": "Descarga los movimientos de tu banco y ábrelos aquí. El archivo no sale de tu dispositivo.",
+    "en": "Download your bank transactions and open them here. The file never leaves your device."
+  },
+  "open": {
+    "es": "Abrir mi archivo",
+    "en": "Open my file"
+  },
+  "example": {
+    "es": "Ver un ejemplo",
+    "en": "See an example"
+  },
+  "example.file": {
+    "es": "Ejemplo inventado",
+    "en": "Made-up example"
+  },
+  "example.note": {
+    "es": "Es un ejemplo con datos inventados.",
+    "en": "This is an example with made-up data."
+  },
+  "kinds": {
+    "es": "CSV, Excel, OFX, QFX o PDF",
+    "en": "CSV, Excel, OFX, QFX or PDF"
+  },
+  "back": {
+    "es": "Volver",
+    "en": "Back"
+  },
+  "close": {
+    "es": "Cerrar",
+    "en": "Close"
+  },
+  "ok": {
+    "es": "Entendido",
+    "en": "Got it"
+  },
+  "went": {
+    "es": "Salieron",
+    "en": "Money out"
+  },
+  "came": {
+    "es": "Entraron",
+    "en": "Money in"
+  },
+  "left": {
+    "es": "Diferencia",
+    "en": "Difference"
+  },
+  "span": {
+    "es": "Del {a} al {b}",
+    "en": "{a} to {b}"
+  },
+  "coin": {
+    "es": "Moneda",
+    "en": "Currency"
+  },
+  "coin.none": {
+    "es": "Sin moneda",
+    "en": "No currency"
+  },
+  "months": {
+    "es": "Gastos por mes",
+    "en": "Spending by month"
+  },
+  "months.pick": {
+    "es": "Elige un mes para ver solo ese mes.",
+    "en": "Pick a month to see just that month."
+  },
+  "months.all": {
+    "es": "Ver todos los meses",
+    "en": "See all months"
+  },
+  "months.every": {
+    "es": "Todos los meses",
+    "en": "All months"
+  },
+  "part": {
+    "es": "incompleto",
+    "en": "partial"
+  },
+  "part.note": {
+    "es": "Una barra clara es un mes incompleto.",
+    "en": "A faint bar is a partial month."
+  },
+  "picture": {
+    "es": "Tus gastos: a mayor bloque, más dinero",
+    "en": "Your spending: bigger block, more money"
+  },
+  "groups": {
+    "es": "Por tipo",
+    "en": "By type"
+  },
+  "rest": {
+    "es": "{n} más",
+    "en": "{n} more"
+  },
+  "n.one": {
+    "es": "1 movimiento",
+    "en": "1 transaction"
+  },
+  "n": {
+    "es": "{n} movimientos",
+    "en": "{n} transactions"
+  },
+  "again": {
+    "es": "Se repiten",
+    "en": "Repeating charges"
+  },
+  "again.line": {
+    "es": "Juntos son cerca de {n} al mes.",
+    "en": "Together, about {n} a month."
+  },
+  "every.week": {
+    "es": "Cada semana",
+    "en": "Every week"
+  },
+  "every.month": {
+    "es": "Cada mes",
+    "en": "Every month"
+  },
+  "every.year": {
+    "es": "Cada año",
+    "en": "Every year"
+  },
+  "went.up": {
+    "es": "subió de {a} a {b} en {m}",
+    "en": "went from {a} to {b} in {m}"
+  },
+  "varies": {
+    "es": "cambia cada vez",
+    "en": "changes each time"
+  },
+  "changed": {
+    "es": "Qué cambió en {m}",
+    "en": "What changed in {m}"
+  },
+  "changed.more": {
+    "es": "Salieron {n} más que en {m}.",
+    "en": "{n} more went out than in {m}."
+  },
+  "changed.less": {
+    "es": "Salieron {n} menos que en {m}.",
+    "en": "{n} less went out than in {m}."
+  },
+  "changed.same": {
+    "es": "Salió lo mismo que en {m}.",
+    "en": "The same amount went out as in {m}."
+  },
+  "from.to": {
+    "es": "De {a} a {b}",
+    "en": "{a} to {b}"
+  },
+  "twice": {
+    "es": "Quizá cobrado dos veces",
+    "en": "Maybe charged twice"
+  },
+  "twice.line": {
+    "es": "Mismo lugar y mismo importe, el mismo día o al siguiente. Puede estar bien: revísalo.",
+    "en": "Same place and amount, same day or the next. It may be right: take a look."
+  },
+  "own": {
+    "es": "Entre tus cuentas",
+    "en": "Between your accounts"
+  },
+  "own.line": {
+    "es": "Es dinero que cambió de lugar. No cuenta como gasto ni como entrada.",
+    "en": "Money that only moved. It isn't counted as spending or as income."
+  },
+  "own.see": {
+    "es": "Ver cuáles",
+    "en": "See which ones"
+  },
+  "both": {
+    "es": "Estaban en dos archivos",
+    "en": "In two of your files"
+  },
+  "both.line": {
+    "es": "Se contaron una sola vez.",
+    "en": "Counted only once."
+  },
+  "both.why": {
+    "es": "Tienen el mismo día, importe y concepto que otro movimiento de otro archivo.",
+    "en": "They have the same day, amount and description as a transaction in another file."
+  },
+  "both.count": {
+    "es": "Contarlos también",
+    "en": "Count them too"
+  },
+  "read": {
+    "es": "Lo que se leyó",
+    "en": "What was read"
+  },
+  "check.ok": {
+    "es": "El saldo del archivo coincide renglón por renglón.",
+    "en": "The file's balance matches line by line."
+  },
+  "check.off.one": {
+    "es": "En 1 renglón el saldo del archivo no coincide. Puede faltar un movimiento.",
+    "en": "The file's balance doesn't match on 1 line. A transaction may be missing."
+  },
+  "check.off": {
+    "es": "En {n} renglones el saldo no coincide. Pueden faltar movimientos.",
+    "en": "The balance doesn't match on {n} lines. Transactions may be missing."
+  },
+  "unread.none": {
+    "es": "No quedó ningún renglón sin leer.",
+    "en": "Every line was read."
+  },
+  "unread.one": {
+    "es": "1 renglón no se contó",
+    "en": "1 line was not counted"
+  },
+  "unread": {
+    "es": "{n} renglones no se contaron",
+    "en": "{n} lines were not counted"
+  },
+  "unread.title": {
+    "es": "Renglones sin contar",
+    "en": "Lines not counted"
+  },
+  "unread.why": {
+    "es": "No se entendieron con certeza, así que no están en ninguna suma. Aquí están tal como vienen en el archivo.",
+    "en": "They couldn't be read with certainty, so they aren't in any total. Here they are, just as they appear in the file."
+  },
+  "unread.more": {
+    "es": "Y {n} renglones más.",
+    "en": "And {n} more lines."
+  },
+  "row": {
+    "es": "Renglón {n}",
+    "en": "Line {n}"
+  },
+  "why.date": {
+    "es": "no se entiende la fecha",
+    "en": "the date is unclear"
+  },
+  "why.amount": {
+    "es": "no se entiende el importe",
+    "en": "the amount is unclear"
+  },
+  "why.sign": {
+    "es": "no dice si entró o salió",
+    "en": "doesn't say if it's in or out"
+  },
+  "why.gone": {
+    "es": "aparece como rechazado o anulado",
+    "en": "marked as declined or voided"
+  },
+  "why.row": {
+    "es": "no parece un movimiento",
+    "en": "doesn't look like a transaction"
+  },
+  "ask.order": {
+    "es": "¿Qué fecha es {x}?",
+    "en": "What date is {x}?"
+  },
+  "ask.sign": {
+    "es": "En este movimiento, ¿el dinero salió o entró?",
+    "en": "In this transaction, did money go out or come in?"
+  },
+  "ask.sign.out": {
+    "es": "Salió",
+    "en": "It went out"
+  },
+  "ask.sign.in": {
+    "es": "Entró",
+    "en": "It came in"
+  },
+  "ask.marks": {
+    "es": "¿Cuánto es {x}?",
+    "en": "How much is {x}?"
+  },
+  "ask.marks.big": {
+    "es": "{x}, sin centavos",
+    "en": "{x}, no cents"
+  },
+  "ask.marks.small": {
+    "es": "{x}, con decimales",
+    "en": "{x}, with decimals"
+  },
+  "ask.amount": {
+    "es": "¿Cuál es el importe de este movimiento?",
+    "en": "Which one is this transaction's amount?"
+  },
+  "ask.year": {
+    "es": "¿De qué año es «{x}»?",
+    "en": "What year is “{x}” from?"
+  },
+  "ask.why": {
+    "es": "El archivo no lo dice. Con tu respuesta se lee todo lo demás.",
+    "en": "The file doesn't say. Your answer lets us read the rest."
+  },
+  "fix.how": {
+    "es": "¿Algo no va aquí? Tócalo y elige dónde va.",
+    "en": "Something doesn't belong here? Tap it and pick where it goes."
+  },
+  "fix": {
+    "es": "¿Dónde va?",
+    "en": "Where does it go?"
+  },
+  "fix.all": {
+    "es": "Cambiar los {n} de «{x}» y recordarlo en este dispositivo",
+    "en": "Change all {n} from “{x}” and remember it on this device"
+  },
+  "fix.next": {
+    "es": "Recordarlo para «{x}» en este dispositivo",
+    "en": "Remember it for “{x}” on this device"
+  },
+  "fixed": {
+    "es": "{x} ahora va en {g}",
+    "en": "{x} now goes in {g}"
+  },
+  "undo": {
+    "es": "Deshacer",
+    "en": "Undo"
+  },
+  "see.all": {
+    "es": "Ver los {n}",
+    "en": "See all {n}"
+  },
+  "see.more": {
+    "es": "Ver más",
+    "en": "See more"
+  },
+  "more": {
+    "es": "Abrir otro archivo",
+    "en": "Open another file"
+  },
+  "export": {
+    "es": "Guardar en Excel o CSV",
+    "en": "Save as Excel or CSV"
+  },
+  "export.what": {
+    "es": "Se guarda: {what}, {n}.",
+    "en": "Saves {what}, {n}."
+  },
+  "export.file": {
+    "es": "Gastos",
+    "en": "Spending"
+  },
+  "exported": {
+    "es": "Guardado",
+    "en": "Saved"
+  },
+  "keep": {
+    "es": "Recordar esto en este dispositivo",
+    "en": "Remember this on this device"
+  },
+  "kept": {
+    "es": "Queda guardado en este dispositivo",
+    "en": "Kept on this device"
+  },
+  "unkept": {
+    "es": "Ya no queda guardado aquí",
+    "en": "No longer kept here"
+  },
+  "erase": {
+    "es": "Borrar todo",
+    "en": "Erase everything"
+  },
+  "erased": {
+    "es": "Borrado de este dispositivo",
+    "en": "Erased from this device"
+  },
+  "shared": {
+    "es": "{n} movimientos ya estaban en otro archivo. Se contaron una vez.",
+    "en": "{n} transactions were already in another file. Counted once."
+  },
+  "failed": {
+    "es": "No se pudieron abrir",
+    "en": "Couldn't be opened"
+  },
+  "password": {
+    "es": "Tiene contraseña",
+    "en": "It has a password"
+  },
+  "password.of": {
+    "es": "Contraseña de {name}",
+    "en": "Password for {name}"
+  },
+  "password.go": {
+    "es": "Abrir",
+    "en": "Open"
+  },
+  "privacy": {
+    "es": "Tu archivo se queda aquí",
+    "en": "Your file stays here"
+  },
+  "privacy.site": {
+    "es": "El archivo se lee en la memoria de tu dispositivo. No se sube y no nos conectamos a tu banco.",
+    "en": "The file is read in your device's memory. It isn't uploaded and we don't connect to your bank."
+  },
+  "privacy.kept": {
+    "es": "Al cerrar la página, tus movimientos se olvidan, a menos que toques «Recordar esto». Tus correcciones de tipo se recuerdan aquí. «Borrar todo» quita las dos cosas.",
+    "en": "When you close the page, your transactions are forgotten, unless you tap “Remember this”. Your type changes are remembered here. “Erase everything” removes both."
+  },
+  "moves": {
+    "es": "Movimientos",
+    "en": "Transactions"
+  },
+  "col.day": {
+    "es": "Fecha",
+    "en": "Date"
+  },
+  "col.text": {
+    "es": "Concepto",
+    "en": "Description"
+  },
+  "col.shop": {
+    "es": "Lugar",
+    "en": "Place"
+  },
+  "col.group": {
+    "es": "Tipo",
+    "en": "Type"
+  },
+  "col.amount": {
+    "es": "Importe",
+    "en": "Amount"
+  },
+  "col.coin": {
+    "es": "Moneda",
+    "en": "Currency"
+  },
+  "col.file": {
+    "es": "Archivo",
+    "en": "File"
+  },
+  "col.count": {
+    "es": "Cuántos",
+    "en": "How many"
+  },
+  "error.DAMAGED": {
+    "es": "No pudimos leer este archivo. Puede estar dañado.",
+    "en": "We couldn't read this file. It may be damaged."
+  },
+  "error.NOT_THIS": {
+    "es": "Este archivo no es una lista de movimientos. Busca en tu banco «descargar movimientos».",
+    "en": "This file isn't a list of transactions. Look for “download transactions” at your bank."
+  },
+  "error.EMPTY": {
+    "es": "Este archivo está vacío.",
+    "en": "This file is empty."
+  },
+  "error.NO_ROWS": {
+    "es": "Este archivo no trae ningún movimiento.",
+    "en": "This file has no transactions in it."
+  },
+  "error.NO_TABLE": {
+    "es": "No encontramos fechas e importes en este archivo. Prueba con el CSV o el Excel de tu banco.",
+    "en": "We couldn't find dates and amounts in this file. Try your bank's CSV or Excel file."
+  },
+  "error.NO_TEXT": {
+    "es": "Este PDF es una foto: no trae texto que leer. Prueba con el CSV o el Excel de tu banco.",
+    "en": "This PDF is a picture: it has no text to read. Try your bank's CSV or Excel file."
+  },
+  "error.TOO_BIG": {
+    "es": "Este archivo es demasiado grande. Prueba con menos meses.",
+    "en": "This file is too big. Try fewer months."
+  },
+  "error.SAME": {
+    "es": "Ese archivo ya está abierto.",
+    "en": "That file is already open."
+  },
+  "error.PASSWORD": {
+    "es": "Este archivo tiene contraseña. Ábrelo en tu computadora y guárdalo sin ella.",
+    "en": "This file has a password. Open it on your computer and save it without one."
+  },
+  "error.BAD_PASSWORD": {
+    "es": "Esa contraseña no lo abre.",
+    "en": "That password doesn't open it."
+  },
+  "error.NET": {
+    "es": "No pudimos cargar una parte de la herramienta. Revisa tu conexión y prueba otra vez.",
+    "en": "Part of the tool didn't load. Check your connection and try again."
+  },
+  "error.NO_ROOM": {
+    "es": "No se pudo guardar en este dispositivo. Puede que falte espacio.",
+    "en": "Couldn't save on this device. There may not be enough space."
+  },
+  "error.NO_ERASE": {
+    "es": "No se pudo borrar todo. Prueba otra vez o borra los datos del sitio en tu navegador.",
+    "en": "Couldn't erase everything. Try again or clear the site's data in your browser."
+  },
+  "g.home": {
+    "es": "Casa",
+    "en": "Home"
+  },
+  "g.bills": {
+    "es": "Servicios",
+    "en": "Bills"
+  },
+  "g.food": {
+    "es": "Supermercado",
+    "en": "Groceries"
+  },
+  "g.eat": {
+    "es": "Comer fuera",
+    "en": "Eating out"
+  },
+  "g.move": {
+    "es": "Transporte",
+    "en": "Transport"
+  },
+  "g.health": {
+    "es": "Salud",
+    "en": "Health"
+  },
+  "g.shop": {
+    "es": "Compras",
+    "en": "Shopping"
+  },
+  "g.fun": {
+    "es": "Ocio",
+    "en": "Fun"
+  },
+  "g.learn": {
+    "es": "Estudio",
+    "en": "Learning"
+  },
+  "g.trip": {
+    "es": "Viajes",
+    "en": "Travel"
+  },
+  "g.family": {
+    "es": "Familia",
+    "en": "Family"
+  },
+  "g.fees": {
+    "es": "Comisiones",
+    "en": "Fees"
+  },
+  "g.cash": {
+    "es": "Efectivo",
+    "en": "Cash"
+  },
+  "g.card": {
+    "es": "Tarjeta",
+    "en": "Card"
+  },
+  "g.send": {
+    "es": "Envíos",
+    "en": "Sent"
+  },
+  "g.other": {
+    "es": "Sin tipo",
+    "en": "No type yet"
+  },
+  "g.in": {
+    "es": "Entradas",
+    "en": "Money in"
+  },
+  "g.own": {
+    "es": "Entre cuentas",
+    "en": "Own accounts"
+  }
+}
