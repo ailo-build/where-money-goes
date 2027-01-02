@@ -20,6 +20,8 @@ html.taller-lleno :is(header.marco,footer.marco-pie){display:none}
 html.taller-lleno main.taller{position:fixed;inset:0;z-index:60;max-width:none;background:var(--bg)}
 .taller .barra{flex:none;display:flex;align-items:center;gap:8px;height:64px;padding:0 max(12px,env(safe-area-inset-right)) 0 max(8px,env(safe-area-inset-left));border-bottom:1px solid var(--line-soft);background:var(--bg)}
 .taller .barra h1{margin-right:auto;font-size:16px;font-weight:650;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* En uso, en el teléfono, la varita va sin su nombre: con él tapaba el título (en la entrada de la herramienta sí se lee). */
+@media (max-width:480px){.taller .open .barra h1{min-width:0}.taller .open .barra [data-tuya].tuya-boton.tuya-boton{width:44px;padding:0}.taller .open .barra .tuya-boton span{display:none}}
 .taller h1,.taller h2,.taller h3,.taller p{margin: 0;}
 .taller h2{font-size: 20px; line-height: 1.25; font-weight: 650; letter-spacing: -.01em;}
 .taller h3{font-size: 14px; font-weight: 600; color: var(--soft);}
