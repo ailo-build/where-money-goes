@@ -33,3 +33,14 @@ test('each page is closed to other sites, and its files are here', () => {
     for (const [, to] of s.matchAll(/(?:src|href)="([^"#]+)"/g)) { assert.doesNotMatch(to, /^(https?:|\/)/, to); if (!/^data:/.test(to)) assert.ok(existsSync(join(dirname(f), to)), to); }
   }
 });
+// A page with no picture of its own arrives in a chat as a bare link.
+test('each page has a title, a line and a picture to show when someone sends it', () => {
+  for (const f of pages) {
+    const s = readFileSync(f, 'utf8'), name = relative(root, f), og = (k) => new RegExp(`<meta property="og:${k}" content="([^"]+)">`).exec(s)?.[1];
+    for (const k of ['title', 'description', 'image:alt']) assert.ok(og(k), `${name}: og:${k}`);
+    const at = /^https:\/\/.+\/(docs\/.+\.jpg)$/.exec(og('image') || ''); assert.ok(at, `${name}: og:image, with its full address`);
+    const b = readFileSync(join(root, at[1])); assert.ok(b.length < 300000, 'WhatsApp leaves out a heavy picture');
+    let i = 2; while (b[i] === 0xff && ![0xc0, 0xc1, 0xc2].includes(b[i + 1])) i += 2 + b.readUInt16BE(i + 2);
+    assert.deepEqual([b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)], [Number(og('image:width')), Number(og('image:height'))], 'its size');
+  }
+});
